@@ -1,0 +1,26 @@
+# MacBook M2 16 GB-safe MLX-LM LoRA configuration.
+# Run from the repository root on macOS after installing mlx-lm[train].
+model: "HuggingFaceTB/SmolLM2-135M-Instruct"
+train: true
+fine_tune_type: lora
+optimizer: adamw
+seed: 42
+num_layers: 8
+batch_size: 2
+iters: 1200
+val_batches: 25
+learning_rate: 0.00001
+steps_per_report: 10
+steps_per_eval: 200
+grad_accumulation_steps: 4
+adapter_path: "adapters/smollm2-135m-m2"
+save_every: 200
+test: false
+max_seq_length: 256
+grad_checkpoint: true
+lora_parameters:
+  keys: ["self_attn.q_proj", "self_attn.v_proj"]
+  rank: 8
+  scale: 16.0
+  dropout: 0.05
+data: "data/mlx_m2"

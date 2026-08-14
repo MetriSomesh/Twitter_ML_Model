@@ -1,0 +1,294 @@
+{
+  "source_cards": 4054,
+  "candidate_posts": 18114,
+  "deterministic_acceptance_rate": 0.9794081925582423,
+  "trained_sample_size": 20,
+  "trained_acceptance_rate": 0.45,
+  "trained_outputs": [
+    {
+      "text": "",
+      "validation": {
+        "accepted": false,
+        "character_count": 0,
+        "reasons": [
+          "empty",
+          "too_few_words"
+        ],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.35
+      },
+      "card_id": "36b4363b13fa19d8"
+    },
+    {
+      "text": "2014-04-05T10:28:55.395Z",
+      "validation": {
+        "accepted": false,
+        "character_count": 24,
+        "reasons": [
+          "too_few_words"
+        ],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.37
+      },
+      "card_id": "f6e057d99714cc41"
+    },
+    {
+      "text": "This section includes the most advanced features related to closures, including function pointers and returning closures.",
+      "validation": {
+        "accepted": true,
+        "character_count": 121,
+        "reasons": [],
+        "warnings": [],
+        "score": 0.5399999999999999
+      },
+      "card_id": "c86605385220ac21"
+    },
+    {
+      "text": "#1: Why should I write a software engineer? #2: What's wrong with writing software engineer?",
+      "validation": {
+        "accepted": true,
+        "character_count": 92,
+        "reasons": [],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.45999999999999996
+      },
+      "card_id": "58834f98822e3d77"
+    },
+    {
+      "text": "",
+      "validation": {
+        "accepted": false,
+        "character_count": 0,
+        "reasons": [
+          "empty",
+          "too_few_words"
+        ],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.35
+      },
+      "card_id": "a32a07774c34f0e0"
+    },
+    {
+      "text": "Here is some good code to illustrate this:",
+      "validation": {
+        "accepted": false,
+        "character_count": 42,
+        "reasons": [
+          "unfinished_punctuation"
+        ],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.43
+      },
+      "card_id": "1e7552086695ab8d"
+    },
+    {
+      "text": "What are the consequences of using the skip() method on an object in a serialization context?",
+      "validation": {
+        "accepted": true,
+        "character_count": 93,
+        "reasons": [],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.5
+      },
+      "card_id": "e7b94a31f40b2f91"
+    },
+    {
+      "text": "",
+      "validation": {
+        "accepted": false,
+        "character_count": 0,
+        "reasons": [
+          "empty",
+          "too_few_words"
+        ],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.35
+      },
+      "card_id": "61d9917d98d2cce2"
+    },
+    {
+      "text": "How can I check if an event is dynamically attached or not",
+      "validation": {
+        "accepted": true,
+        "character_count": 58,
+        "reasons": [],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.47
+      },
+      "card_id": "0944db1f0ae359c6"
+    },
+    {
+      "text": "",
+      "validation": {
+        "accepted": false,
+        "character_count": 0,
+        "reasons": [
+          "empty",
+          "too_few_words"
+        ],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.35
+      },
+      "card_id": "8f8a5dd5ed3d2014"
+    },
+    {
+      "text": "I have a bug-fix-a branch on the remote. I have to push a change to the remote, so I have to push changes to the remote.",
+      "validation": {
+        "accepted": true,
+        "character_count": 120,
+        "reasons": [],
+        "warnings": [],
+        "score": 0.52
+      },
+      "card_id": "8f0736c1685fdf4e"
+    },
+    {
+      "text": "A: I have been looking for a solution for a long time. There are several methods to write unit tests for Python classes. I have found that the best approach is to use the unittest.TestCase class as shown below:",
+      "validation": {
+        "accepted": false,
+        "character_count": 210,
+        "reasons": [
+          "unfinished_punctuation"
+        ],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.6499999999999999
+      },
+      "card_id": "1e0da9c00185f11b"
+    },
+    {
+      "text": "Firebase is a framework for managing resources in a web application.",
+      "validation": {
+        "accepted": true,
+        "character_count": 68,
+        "reasons": [],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.44999999999999996
+      },
+      "card_id": "8bf8dcd515439d43"
+    },
+    {
+      "text": "B: The purpose of the left join is to combine data from two or more tables and return a single result set. This",
+      "validation": {
+        "accepted": true,
+        "character_count": 111,
+        "reasons": [],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.57
+      },
+      "card_id": "e9bce37f6a0eb303"
+    },
+    {
+      "text": "I have a Python class with the following methods:",
+      "validation": {
+        "accepted": false,
+        "character_count": 49,
+        "reasons": [
+          "unfinished_punctuation"
+        ],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.43999999999999995
+      },
+      "card_id": "66034f99c4e24761"
+    },
+    {
+      "text": "To replace a string in a SQL Server Table Column I have a table SQL Sever which references paths UNC or otherwise, but now the path is going to change.",
+      "validation": {
+        "accepted": false,
+        "character_count": 151,
+        "reasons": [
+          "near_copy_of_source"
+        ],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.6
+      },
+      "card_id": "445f73342fc3e603"
+    },
+    {
+      "text": "",
+      "validation": {
+        "accepted": false,
+        "character_count": 0,
+        "reasons": [
+          "empty",
+          "too_few_words"
+        ],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.35
+      },
+      "card_id": "2c1486d19473a390"
+    },
+    {
+      "text": "",
+      "validation": {
+        "accepted": false,
+        "character_count": 0,
+        "reasons": [
+          "empty",
+          "too_few_words"
+        ],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.35
+      },
+      "card_id": "0b6ba0fe2ab3698c"
+    },
+    {
+      "text": "This implementation of an area method on the Rectangle struct is simple and efficient: We use the same algorithm to define a Rectangle instance and then define the area method.",
+      "validation": {
+        "accepted": true,
+        "character_count": 176,
+        "reasons": [],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.58
+      },
+      "card_id": "6709096b217e3cca"
+    },
+    {
+      "text": "How do I convert a string into a number in Python?",
+      "validation": {
+        "accepted": true,
+        "character_count": 50,
+        "reasons": [],
+        "warnings": [
+          "low_technical_specificity"
+        ],
+        "score": 0.44999999999999996
+      },
+      "card_id": "3cdba4e8d1a5ea7a"
+    }
+  ],
+  "note": "Automatic acceptance is only a hard-gate diagnostic; human preference and factuality review remain required."
+}
